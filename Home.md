@@ -6,4 +6,4 @@ Welcome to the Test wiki!
 
 ![Hi Pup](https://github.com/JananiRanjith2013/Test/blob/main/puppy.jpeg)
 
-mailto:
+[Please contact](mailto:jainiofcse@gmail.com)
