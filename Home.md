@@ -4,6 +4,6 @@ Welcome to the Test wiki!
 --- | --- | ---
 | col1 Text | col2 Text | col3 Text |
 
-|[An image ](https://github.com/JananiRanjith2013/Test/blob/main/Bliss.jpg)
+![](https://github.com/JananiRanjith2013/Test/blob/main/Bliss.jpg)
 
 mailto:
