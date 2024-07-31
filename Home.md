@@ -1,3 +1,5 @@
+#Table Of Contents
+1.[Table]()
 Welcome to the Test wiki!
 # To Create A Table
 | col1 | col2 | col3 |
@@ -7,3 +9,4 @@ Welcome to the Test wiki!
 ![Hi Pup](https://github.com/JananiRanjith2013/Test/blob/main/puppy.jpeg)
 
 [Please contact](mailto:jainiofcse@gmail.com)
+
