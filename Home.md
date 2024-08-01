@@ -1,5 +1,5 @@
 #Table Of Contents
-1.[Table]()
+1.[Table](#to-create-a-table)
 Welcome to the Test wiki!
 # To Create A Table
 | col1 | col2 | col3 |
