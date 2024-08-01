@@ -1,8 +1,8 @@
 Welcome to the Test wiki!
 # Table Of Contents
-|1.[Table](#to-create-a-table)
-2.[Picture]()
-Welcome to the Test wiki!
+1. [Table](#to-create-a-table)
+2. [Picture](#picture)
+
 # To Create A Table
 | col1 | col2 | col3 |
 --- | --- | ---
